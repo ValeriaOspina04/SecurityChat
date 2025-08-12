@@ -1,9 +1,7 @@
-//sospechosa linea
 public void main(){
-    sistem.out.println("holaaaa");
+    sistem.out.println("hola");
 }
 
-//NO funcionaaaaaaaaaaaaa
 public void Saludar(){
-    return "buenos dias";
+    return "hola buenos dias";
 }
